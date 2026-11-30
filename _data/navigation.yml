@@ -6,5 +6,7 @@ main:
     url: /front-end/
   - title: "about"
     url: /about/
+  - title: "destructura"
+    url: https://www.destructura.io
   - title: "contact"
     url: /contact/
