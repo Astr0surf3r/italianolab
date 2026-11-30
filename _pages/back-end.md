@@ -1,26 +1,28 @@
 ---
+lang: en
+ref: back-end
 permalink: /back-end/
-title: "Back-End Sofware Development"
+title: "Back-End Software Development"
 excerpt: "About the works made in the Software Development Lab."
 layouts_gallery_backend_development:
   - url: /assets/images/mongodb-300x240px.gif
     image_path: /assets/images/mongodb-300x240px.gif
-    alt: "splash layout example"
+    alt: "MongoDB logo"
   - url: /assets/images/node-js-express-js-400x240px.png
     image_path: /assets/images/node-js-express-js-400x240px.png
-    alt: "single layout with comments and related posts"
+    alt: "Node.js and Express.js logos"
   - url: /assets/images/postgresql-360x240px.png
     image_path: /assets/images/postgresql-360x240px.png
-    alt: "splash layout example"
+    alt: "PostgreSQL logo"
   - url: /assets/images/rails-426x240px.png
     image_path: /assets/images/rails-426x240px.png
-    alt: "single layout with comments and related posts"
+    alt: "Ruby on Rails logo"
   - url: /assets/images/aws.png
     image_path: /assets/images/aws.png
-    alt: "splash layout example"
+    alt: "AWS logo"
   - url: /assets/images/ruby.png
     image_path: /assets/images/ruby.png
-    alt: "splash layout example"
+    alt: "Ruby logo"
 last_modified_at: 2024-05-10T10:23:16-04:00
 toc: true
 author_profile: true

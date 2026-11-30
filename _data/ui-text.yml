@@ -323,19 +323,19 @@ pt-BR:
 # Italian
 # -------
 it: &DEFAULT_IT
-  skip_links                 :
-  skip_primary_nav           :
-  skip_content               :
-  skip_footer                :
+  skip_links                 : "Link rapidi"
+  skip_primary_nav           : "Vai alla navigazione principale"
+  skip_content               : "Vai al contenuto"
+  skip_footer                : "Vai al piè di pagina"
   page                       : "Pagina"
   pagination_previous        : "Precedente"
   pagination_next            : "Prossima"
   breadcrumb_home_label      : "Home"
   breadcrumb_separator       : "/"
-  menu_label                 :
-  search_label               :
+  menu_label                 : "Apri/chiudi menu"
+  search_label               : "Apri/chiudi ricerca"
   toc_label                  : "Indice della pagina"
-  ext_link_label             : "Link"
+  ext_link_label             : "Link diretto"
   less_than                  : "meno di"
   minute_read                : "minuto/i di lettura"
   share_on_label             : "Condividi"
@@ -344,15 +344,15 @@ it: &DEFAULT_IT
   categories_label           : "Categorie:"
   date_label                 : "Aggiornato:"
   comments_label             : "Scrivi un commento"
-  comments_title             :
+  comments_title             : "Commenti"
   more_label                 : "Scopri di più"
-  related_label              : "Potrebbe Piacerti Anche"
+  related_label              : "Potrebbe piacerti anche"
   follow_label               : "Segui:"
   feed_label                 : "Feed"
-  powered_by                 : "Powered by"
-  website_label              : "Website"
+  powered_by                 : "Realizzato con"
+  website_label              : "Sito web"
   email_label                : "Email"
-  recent_posts               : "Articoli Recenti"
+  recent_posts               : "Articoli recenti"
   undefined_wpm              : "Parametro words_per_minute non definito in _config.yml"
   comment_form_info          : "Il tuo indirizzo email non sarà pubblicato. Sono segnati i campi obbligatori"
   comment_form_comment_label : "Commenta"
@@ -365,11 +365,11 @@ it: &DEFAULT_IT
   comment_success_msg        : "Grazie per il tuo commento! Verrà visualizzato nel sito una volta che sarà approvato."
   comment_error_msg          : "C'è stato un errore con il tuo invio. Assicurati che tutti i campi richiesti siano stati completati e riprova."
   loading_label              : "Caricamento..."
-  search_label_text          :
+  search_label_text          : "Inserisci termini di ricerca..."
   search_placeholder_text    : "Inserisci termini di ricerca..."
-  search_algolia_no_results  :
-  results_found              : "Risultati"
-  back_to_top                : "Vai su"
+  search_algolia_no_results  : "Nessun risultato"
+  results_found              : "Risultato/i trovato/i"
+  back_to_top                : "Torna su"
 it-IT:
   <<: *DEFAULT_IT
 

@@ -1,0 +1,24 @@
+# Per-language site strings (bilingual EN/IT).
+# Pages pick a block with `lang:` in their front matter; English is the default.
+en:
+  home_url: "/"
+  subtitle: "Salvatore's Website: A Full-Stack Software Engineer"
+  description: "Fullstack Development & Software Engineering Lab"
+  author_bio: "Full-Stack Software Engineer"
+  author_location: "Latin America"
+  switch_label: "Language"
+  author_links:
+    "Github Repository": "Github Repository"
+    "LinkedIn Page": "LinkedIn Page"
+    "ItalianoLab Website Source Code": "ItalianoLab Website Source Code"
+it:
+  home_url: "/it/"
+  subtitle: "Il sito di Salvatore: Software Engineer Full-Stack"
+  description: "Laboratorio di sviluppo Full-Stack e ingegneria del software"
+  author_bio: "Software Engineer Full-Stack"
+  author_location: "America Latina"
+  switch_label: "Lingua"
+  author_links:
+    "Github Repository": "Repository GitHub"
+    "LinkedIn Page": "Profilo LinkedIn"
+    "ItalianoLab Website Source Code": "Codice sorgente del sito ItalianoLab"

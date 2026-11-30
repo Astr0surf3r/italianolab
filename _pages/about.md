@@ -1,4 +1,6 @@
 ---
+lang: en
+ref: about
 layout: single
 permalink: /about/
 title: "About"

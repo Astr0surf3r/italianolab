@@ -1,4 +1,6 @@
 ---
+lang: en
+ref: sketchup-ruby-api
 permalink: /sketchup-ruby-api/
 title: "Develop with Sketchup Ruby API"
 excerpt: "About my experience with 3D modeling and automation using SketchUp Ruby API."

@@ -2,6 +2,17 @@
 
 <!-- insert favicons. use https://realfavicongenerator.net/ -->
 
+<!-- Language alternates (EN/IT): pages that share a `ref` are translations of each other -->
+{%- if page.ref -%}
+  {%- assign translations = site.pages | where: "ref", page.ref -%}
+  {%- for tr in translations %}
+<link rel="alternate" hreflang="{{ tr.lang | default: 'en' }}" href="{{ tr.url | absolute_url }}">
+    {%- if tr.lang == "en" %}
+<link rel="alternate" hreflang="x-default" href="{{ tr.url | absolute_url }}">
+    {%- endif -%}
+  {%- endfor %}
+{%- endif %}
+
 <!-- Custom styles -->
 <link rel="stylesheet" href="/assets/css/custom.css">
 <link rel="stylesheet" href="/assets/css/cookie-consent.css">

@@ -1,14 +1,16 @@
 ---
+lang: en
+ref: coding
 permalink: /coding/
-title: "Sofware Development"
+title: "Software Development"
 excerpt: "About the works made in the Software Development Lab."
 layouts_gallery_development:
   - url: /assets/images/mm-tc.png
     image_path: /assets/images/mm-tc.png
-    alt: "splash layout example"
+    alt: "Telecertificati.it home page"
   - url: /assets/images/mm-ja77bet.png
     image_path: /assets/images/mm-ja77bet.png
-    alt: "single layout with comments and related posts"
+    alt: "JA77BET.com home page with real-time betting statistics dashboard"
 last_modified_at: 2021-11-11T10:23:16-04:00
 toc: false
 author_profile: true
