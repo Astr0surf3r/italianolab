@@ -15,7 +15,7 @@ layouts_gallery_git:
   - url: https://www.gitlab.com
     image_path: /assets/images/gitlab.png
     alt: "Gitlab"
-  - url: https://www.gitlab.com
+  - url: https://github.com
     image_path: /assets/images/github.png
     alt: "GitHub"
 last_modified_at: 2024-05-10T10:23:16-04:00
