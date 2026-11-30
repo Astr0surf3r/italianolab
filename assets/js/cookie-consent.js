@@ -7,16 +7,32 @@ document.addEventListener('DOMContentLoaded', function() {
   }
 });
 
+// Banner text per language; the page language comes from <html lang="...">
+const COOKIE_TEXT = {
+  en: {
+    message: "This website uses cookies to ensure you get the best experience on our website.",
+    accept: "Accept all cookies",
+    decline: "Only necessary cookies"
+  },
+  it: {
+    message: "Questo sito utilizza i cookie per offrirti la migliore esperienza di navigazione.",
+    accept: "Accetta tutti i cookie",
+    decline: "Solo cookie necessari"
+  }
+};
+
 function showCookieBanner() {
+  const lang = (document.documentElement.lang || "en").slice(0, 2);
+  const text = COOKIE_TEXT[lang] || COOKIE_TEXT.en;
   const cookieBanner = document.createElement('div');
   cookieBanner.id = 'cookie-banner';
   cookieBanner.className = 'cookie-banner';
   cookieBanner.innerHTML = `
     <div class="cookie-content">
-      <p>This website uses cookies to ensure you get the best experience on our website.</p>
+      <p>${text.message}</p>
       <div class="cookie-buttons">
-        <button id="cookie-accept" class="btn btn--primary">Accept all cookies</button>
-        <button id="cookie-decline" class="btn">Only necessary cookies</button>
+        <button id="cookie-accept" class="btn btn--primary">${text.accept}</button>
+        <button id="cookie-decline" class="btn">${text.decline}</button>
       </div>
     </div>
   `;
