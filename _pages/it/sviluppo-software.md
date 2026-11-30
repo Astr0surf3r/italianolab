@@ -8,10 +8,10 @@ excerpt: "I lavori realizzati nel laboratorio di sviluppo software."
 layouts_gallery_development:
   - url: /assets/images/mm-tc.png
     image_path: /assets/images/mm-tc.png
-    alt: "Screenshot di un progetto software"
+    alt: "Home page di Telecertificati.it"
   - url: /assets/images/mm-ja77bet.png
     image_path: /assets/images/mm-ja77bet.png
-    alt: "Screenshot di un progetto software"
+    alt: "Home page di JA77BET.com con la dashboard delle statistiche sulle scommesse in tempo reale"
 last_modified_at: 2026-11-30T10:00:00-04:00
 toc: false
 author_profile: true
