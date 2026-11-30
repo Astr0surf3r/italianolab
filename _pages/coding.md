@@ -2,7 +2,7 @@
 lang: en
 ref: coding
 permalink: /coding/
-title: "Sofware Development"
+title: "Software Development"
 excerpt: "About the works made in the Software Development Lab."
 layouts_gallery_development:
   - url: /assets/images/mm-tc.png

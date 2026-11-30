@@ -2,7 +2,7 @@
 lang: en
 ref: architecture
 permalink: /architecture/
-title: "Architecural Engineer"
+title: "Architectural Engineer"
 excerpt: "About the works we made in the Architecture Engineer Lab."
 layouts_gallery_architectural:
   - url: /assets/images/mm-small-house-indoor.png

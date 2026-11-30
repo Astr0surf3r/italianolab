@@ -2,7 +2,7 @@
 lang: en
 ref: back-end
 permalink: /back-end/
-title: "Back-End Sofware Development"
+title: "Back-End Software Development"
 excerpt: "About the works made in the Software Development Lab."
 layouts_gallery_backend_development:
   - url: /assets/images/mongodb-300x240px.gif

@@ -3,7 +3,7 @@ lang: en
 ref: front-end
 layout: single
 permalink: /front-end/
-title: "Front-End Sofware Development"
+title: "Front-End Software Development"
 excerpt: "About the works made in the Software Development Lab."
 layouts_gallery_development:
   - url: /assets/images/web-development-front-end.png
