@@ -10,6 +10,10 @@ layouts_italianolab:
   - url: http://www.italianolab.com
     image_path: /assets/images/italianolab-screenshot.png
     alt: "single layout with comments and related posts"
+layouts_destructura:
+  - url: https://www.destructura.io
+    image_path: /assets/images/verifica-resistenza-destructura.png
+    alt: "Destructura bending resistance check (NTC2018 / EC2)"
 layouts_hourtask:
   - url: https://github.com/Astr0surf3r/hourtask
     image_path: /assets/images/hourtask.png
@@ -26,6 +30,8 @@ On this page, I showcase the projects I have completed both as a freelancer and 
 2026 - [Destructura](https://www.destructura.io) is a professional web platform for structural calculation and verification, built for structural engineers and building professionals. It provides calculators and checks for reinforced concrete (EC2), steel (EC3), timber (EC5) and masonry (EC6) elements, all compliant with the Italian NTC2018 and the Eurocodes, with dedicated tools for beams, columns, lintels, foundations, a maintenance plan, and a set of free tools. The platform is currently in alpha.
 
 [Visit Destructura.io](https://www.destructura.io){: .btn .btn--primary}
+
+{% include gallery id="layouts_destructura" caption="`Destructura.io` bending resistance check (NTC2018 / EC2)" %}
 
 ## Hourtask
 2024 - I usually write code to create simple software to demonstrate my abilities. I have carried out several personal projects, not all of which are public. Recently, I decided to make Hourtask, a time tracking software, public, and as soon as it was public, I decided to make it open source. You can fork it or download it and use it personally. Made with Ruby 3 and Rails 6 and uses Sqlite3 as a database. For any other information or clarification, do not hesitate to contact me. Ciao!
