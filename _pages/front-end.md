@@ -8,7 +8,7 @@ excerpt: "About the works made in the Software Development Lab."
 layouts_gallery_development:
   - url: /assets/images/web-development-front-end.png
     image_path: /assets/images/web-development-front-end.png
-    alt: "splash layout example"
+    alt: "Front-end tools logos: React, Redux, JavaScript, Bootstrap, CSS3, HTML5"
 last_modified_at: 2024-05-10T10:23:16-04:00
 toc: true
 author_profile: true

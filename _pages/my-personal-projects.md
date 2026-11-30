@@ -7,11 +7,11 @@ excerpt: "About the works that I made."
 layouts_telecertificati:
   - url: http://www.telecertificati.com
     image_path: /assets/images/mm-tc.png
-    alt: "splash layout example"
+    alt: "Telecertificati.it home page"
 layouts_italianolab:
   - url: http://www.italianolab.com
     image_path: /assets/images/italianolab-screenshot.png
-    alt: "single layout with comments and related posts"
+    alt: "Italianolab.com home page"
 layouts_destructura:
   - url: https://www.destructura.io
     image_path: /assets/images/verifica-resistenza-destructura.png
@@ -19,7 +19,7 @@ layouts_destructura:
 layouts_hourtask:
   - url: https://github.com/Astr0surf3r/hourtask
     image_path: /assets/images/hourtask.png
-    alt: "single layout with comments and related posts"
+    alt: "Hourtask home page"
 
 last_modified_at: 2026-11-29T10:23:16-04:00
 toc: true
