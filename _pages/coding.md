@@ -1,4 +1,6 @@
 ---
+lang: en
+ref: coding
 permalink: /coding/
 title: "Sofware Development"
 excerpt: "About the works made in the Software Development Lab."

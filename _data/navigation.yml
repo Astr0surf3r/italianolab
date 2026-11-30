@@ -10,3 +10,16 @@ main:
     url: /my-personal-projects/
   - title: "contact"
     url: /contact/
+
+# main links (Italian)
+main_it:
+  - title: "back-end"
+    url: /it/back-end/
+  - title: "front-end"
+    url: /it/front-end/
+  - title: "chi sono"
+    url: /it/chi-sono/
+  - title: "portfolio"
+    url: /it/progetti-personali/
+  - title: "contatti"
+    url: /it/contatti/

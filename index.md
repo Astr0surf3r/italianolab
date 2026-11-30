@@ -1,4 +1,6 @@
 ---
+lang: en
+ref: home
 layout: home_feature_above
 permalink: /
 hidden: true

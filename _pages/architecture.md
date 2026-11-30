@@ -1,4 +1,6 @@
 ---
+lang: en
+ref: architecture
 permalink: /architecture/
 title: "Architecural Engineer"
 excerpt: "About the works we made in the Architecture Engineer Lab."

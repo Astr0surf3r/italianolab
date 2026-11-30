@@ -1,4 +1,6 @@
 ---
+lang: en
+ref: back-end
 permalink: /back-end/
 title: "Back-End Sofware Development"
 excerpt: "About the works made in the Software Development Lab."

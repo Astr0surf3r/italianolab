@@ -1,4 +1,6 @@
 ---
+lang: en
+ref: portfolio
 permalink: /my-personal-projects/
 title: "My Personal Projects"
 excerpt: "About the works that I made."

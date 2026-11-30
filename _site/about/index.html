@@ -85,6 +85,10 @@
 
 <!-- insert favicons. use https://realfavicongenerator.net/ -->
 
+<!-- Language alternates (EN/IT): pages that share a `ref` are translations of each other -->
+<link rel="alternate" hreflang="en" href="http://localhost:4000/about/">
+<link rel="alternate" hreflang="x-default" href="http://localhost:4000/about/">
+
 <!-- Custom styles -->
 <link rel="stylesheet" href="/assets/css/custom.css">
 <link rel="stylesheet" href="/assets/css/cookie-consent.css">
@@ -129,7 +133,10 @@
               <a href="/my-personal-projects/">portfolio</a>
             </li><li class="masthead__menu-item">
               <a href="/contact/">contact</a>
-            </li></ul>
+            </li><li class="masthead__menu-item lang-switch">
+            <a href="/it/" hreflang="it" lang="it" title="Language"><strong>EN</strong> | IT</a>
+          </li>
+        </ul>
         
         <button class="greedy-nav__toggle hidden" type="button">
           <span class="visually-hidden">Toggle menu</span>
@@ -151,8 +158,6 @@
   
   <div class="sidebar sticky">
   
-
-
 <div itemscope itemtype="https://schema.org/Person" class="h-card">
 
   

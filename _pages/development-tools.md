@@ -1,4 +1,6 @@
 ---
+lang: en
+ref: development-tools
 permalink: /development-tools/
 title: "Development Tools"
 excerpt: "About the works made in the Software Development Lab."

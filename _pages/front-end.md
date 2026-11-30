@@ -1,4 +1,6 @@
 ---
+lang: en
+ref: front-end
 layout: single
 permalink: /front-end/
 title: "Front-End Sofware Development"
