@@ -50,6 +50,10 @@
 <loc>http://localhost:4000/</loc>
 </url>
 <url>
+<loc>http://localhost:4000/it/ingegneria-architettonica/</loc>
+<lastmod>2026-12-01T15:00:00+01:00</lastmod>
+</url>
+<url>
 <loc>http://localhost:4000/my-personal-projects/</loc>
 <lastmod>2026-11-29T15:23:16+01:00</lastmod>
 </url>
